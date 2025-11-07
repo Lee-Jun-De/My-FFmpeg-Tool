@@ -1,0 +1,24 @@
+```gitignore
+# 忽略所有 .exe 執行檔
+*.exe
+
+# 忽略 Python 的快取
+__pycache__/
+*.pyc
+
+# 忽略 PyInstaller 打包時產生的資料夾
+dist/
+build/
+*.spec
+
+# 忽略我們在合併時產生的暫存檔
+mergelist.txt
+
+# 忽略所有下載或轉檔的影片/音訊 (避免不小心上傳)
+*.mp4
+*.mp3
+*.mkv
+*.mov
+*.gif
+*.aac
+*.wav
